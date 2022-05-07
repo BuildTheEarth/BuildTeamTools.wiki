@@ -1,5 +1,3 @@
-# BTE Generator
-
 This module lets you generate complex structures using server side scripts.
 If used correctly it allows you to speed up your building process up to 70% and skip boring and repetetive parts of the construction.
 Especially in villages where all buildings are similar rectangle boxes and the roads are very basic it allows you to create entire disticts in no time.
