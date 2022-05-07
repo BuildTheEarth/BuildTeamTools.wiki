@@ -10,7 +10,7 @@ To customize the building you can add parameters.<br>
 All parameters are **optional** and if not set they will either use a random value or a fixed one.
 The default values are noted for each parameter below.
 
-This is the `/gen` command with all possible parameters:
+This is the `/gen` command with all possible parameters:<br>
 `/gen house -w <id> -r <id> -b <id> -wd <id> -fc <amount> -fh <height> -bh <height> -wdh <height> -wdw <width> -mrh <distance> -rt <type>`
 
 
