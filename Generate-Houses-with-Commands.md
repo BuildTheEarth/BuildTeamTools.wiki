@@ -4,6 +4,16 @@ To generate a simple random house, enter:
 /gen house
 ```
 
+# Parameters
+
+To customize the building you can add parameters.<br>
+All parameters are **optional** and if not set they will either use a random value or a fixed one.
+The default values are noted for each parameter below.
+
+This is the `/gen` command with all possible parameters:
+`/gen house -w <id> -r <id> -b <id> -wd <id> -fc <amount> -fh <height> -bh <height> -wdh <height> -wdw <width> -mrh <distance> -rt <type>`
+
+
 ## Block Parameters
 
 The Block Parameters define the blocks of different parts of the building. If you don't enter them it will choose a random block from a custom block palette.
