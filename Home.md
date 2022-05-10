@@ -1,2 +1,2 @@
-**Welcome to the BuildTeamPlugin Documentation! - An easy to use set of tools for BuildTeams of the BuildTheEarth project.**
+**Welcome to the BuildTeamTools Plugin Documentation! - An easy to use toolset for BuildTeams of the BuildTheEarth project.**
 
