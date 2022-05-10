@@ -1,3 +1,18 @@
+This page will explain you how to generate Houses in Minecraft using the *BuildTeamTools House Generator*.<br>
+The more parameters you add to the command the better the result will fit to your requirements.<br>
+These generated buildings can later be used as a basis for further details.<br>
+
+**Note:** Make sure to preperate your outlines properly before executing the command.
+
+# Preparation
+
+Before generating the house please follow these steps to let the house generate without any issues.
+
+1. If the outline is not made out of <img src="https://www.digminecraft.com/block_recipes/images/bricks.png" width="16" height="16"> Brick Blocks (ID: 45) make sure to change it to this block.
+2. Make sure that the entire outline is at the same heightlevel.
+3. Place a <img src="https://www.digminecraft.com/block_recipes/images/yellow_wool.png" width="16" height="16"> Yellow Wool Block (ID: 35:4) in the center of the outline 
+4. Create a selection with WorldEdit that includes the entire outline. For most cases a Polygon selection should be fine (`//sel poly`)
+
 To generate a simple random house, enter:
 
 ```
