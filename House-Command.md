@@ -1,6 +1,5 @@
 This page will explain you how to generate Houses in Minecraft using the *BuildTeamTools House Generator*.<br>
-The more parameters you add to the command the better the result will fit to your requirements.<br>
-These generated buildings can later be used as a basis for further details.<br>
+The more parameters you add to the command, the better the result will fit to your requirements. If you don't know a parameter then just leave it out and the system will select a value for you. Once you generated the building you can add further details by hand.<br>
 
 **Note:** Make sure to preperate your outlines properly before executing the command.
 
