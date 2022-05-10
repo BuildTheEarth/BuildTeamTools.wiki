@@ -10,8 +10,8 @@ Before generating the house please follow these steps to let the house generate 
 
 1. If the outline is not made out of <img src="https://www.digminecraft.com/block_recipes/images/bricks.png" width="16" height="16"> Brick Blocks (ID: 45) make sure to change it to this block.
 2. Make sure that the entire outline is at the same heightlevel.
-3. Place a <img src="https://www.digminecraft.com/block_recipes/images/yellow_wool.png" width="16" height="16"> Yellow Wool Block (ID: 35:4) in the center of the outline 
-4. Create a selection with WorldEdit that includes the entire outline. For most cases a Polygon selection should be fine (`//sel poly`)
+3. Place a <img src="https://www.digminecraft.com/block_recipes/images/yellow_wool.png" width="16" height="16"> Yellow Wool Block (ID: 35:4) in the center of the outline.
+4. Create a selection with WorldEdit that includes the entire outline unsing a poly selection (`//sel poly`).
 
 To generate a simple random house, enter:
 
