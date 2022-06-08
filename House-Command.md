@@ -1,18 +1,28 @@
-This page will explain you how to generate Houses in Minecraft using the *BuildTeamTools House Generator*.<br>
-The more parameters you add to the command, the better the result will fit to your requirements. If you don't know a parameter then just leave it out and the system will select a value for you. Once you generated the building you can add further details by hand.<br>
+# Introduction
+This page will explain how you can generate building shells using the House Generator.<br>
 
-**Note:** Make sure to preperate your outlines properly before executing the command.
+The House Generator is designed to generate a basic shell of a building which can later be improved and detailed by hand. You can include various parameters with the command, for example, the building's height, wall material, window size and roof type. You do not need to fill all parameters, although the more parameters you include with the command, the closer the result will fit your requirements. If you don't know a parameter, just leave it out, and the system will select a value for you.<br>
+
+The house generator works by using a brick outline of the building on the ground. You may choose to use the building outlines generated during world generation, or alternatively you may create your own building outlines.
 
 # Preparation
 
-Before generating the house please follow these steps to let the house generate without any issues.
+Before generating the building, please follow these steps to ensure that the house generates without any issues:
 
-1. If the outline is not made out of <img src="https://www.digminecraft.com/block_recipes/images/bricks.png" width="16" height="16"> Brick Blocks (ID: 45) make sure to change it to this block.
-2. Make sure that the entire outline is at the same heightlevel.
+1. If the building's outline is not made out of <img src="https://www.digminecraft.com/block_recipes/images/bricks.png" width="16" height="16"> Brick Blocks (ID: 45) make sure to change it to this block.
+2. Make sure that the entire outline is at the same height/level.
 3. Place a <img src="https://www.digminecraft.com/block_recipes/images/yellow_wool.png" width="16" height="16"> Yellow Wool Block (ID: 35:4) in the center of the outline.
-4. Create a selection with WorldEdit that includes the entire outline unsing a poly selection (`//sel poly`).
+4. Create a selection with WorldEdit that includes the entire outline using a polygon selection (`//sel poly`).
 
-To generate a simple random house, enter:
+To enter the generator GUI, enter:
+
+```
+/gen
+```
+Then, select the `Generate House` option. The following pages will then allow you to set each of the parameters for your house
+
+
+Alternatively, to generate a simple random house, enter:
 
 ```
 /gen house
@@ -20,22 +30,16 @@ To generate a simple random house, enter:
 
 # Parameters
 
-To customize the building you can add parameters.<br>
-All parameters are **optional** and if not set they will either use a random value or a fixed one.
-The default values are noted for each parameter below.
-
-This is the `/gen` command with all possible parameters:<br>
-`/gen house -w <id> -r <id> -b <id> -wd <id> -fc <amount> -fh <height> -bh <height> -wdh <height> -wdw <width> -mrh <distance> -rt <type>`
+To customize building generation, you may add parameters.<br>
+All parameters are **optional** and if not set they will either use a random or fixed value.
 
 
 ## Block Parameters
 
-The Block Parameters define the blocks of different parts of the building. If you don't enter them it will choose a random block from a custom block palette.
-
 ### Wall Block [-w]
 
 The Wall Block defines the main color of the facade of the building.
-To change the wall color of the building, add the `-w` flag:
+To change the building's wall material, add the `-w` flag:
 ```
 /gen house -w <id>
 ```
@@ -45,11 +49,11 @@ To find the correct ID of the block you want to use, click [here](https://www.di
 
 ### Roof Block [-r]
 
-The Roof Block of the building. Please note that some blocks will only make sense for some roof types. <br>
+The Roof Block of the building. Please note that some roof types will have a limited block selection. <br>
 For the `FLAT` roof type use full blocks.<br>
 For the `SLABS` roof type use slabs.<br>
 For the `STAIRS` roof type use stairs.<br>
-To change the wall color of the building, add the `-r` flag:
+To change the building's roof material, add the `-r` flag:
 ```
 /gen house -r <id>
 ```
