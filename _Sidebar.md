@@ -7,5 +7,5 @@
 * **[Generator](https://github.com/BuildTheEarth/BuildTeamPlugin/wiki/Generator)**
 * **[House Command](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command)**
 * **[Road Command](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Road-Command)**
-* **[Rail Command](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)**
+* **[Rail Command (beta)](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)**
 * **[Tree Command](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)**
