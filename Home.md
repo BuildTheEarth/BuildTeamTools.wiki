@@ -10,8 +10,8 @@ All used Libraries and APIs are listed below.
 
 - [Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Generator)
   - [Houses](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command)
-  - Roads
-  - Railways
+  - [Roads](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Road-Command)
+  - [Railways (beta)](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)
   - [Trees](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)
 - Build Team Stats (PLANNED)
 - Build Team Security (PLANNED)
