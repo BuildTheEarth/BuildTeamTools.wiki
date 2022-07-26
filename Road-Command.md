@@ -24,131 +24,95 @@ All parameters are **optional** and if not set they will use a pre-determined fi
 
 ![Road Size Parameters]()
 
-### Floor Count [-fc]
+### Lane Count [-c]
 
-The Floor Count Parameter defines the numbers of floors of the building.
-To change the floor count, add the `-fc` flag:
+The Lane Count parameter defines the numbers of (two-sided) lanes to generate for the road. In other words, a lane count of **1** would generate a road with total 2 lanes.
+To change the lane count, add the `-c` flag:
 ```
-/gen house -fc <amount>
-```
-
-### Floor Height [-fh]
-
-The Floor Height Parameter defines the height of each floor of the building.
-To change the floor height of the building, add the `-fh` flag:
-```
-/gen house -fh <height>
-```
-**Default:** 3
-
-### Base Height [-bh]
-
-The Base Height Parameter defines the height of the base at the bottom of the building.
-To change the height of the base of the building, add the `-bh` flag:
-```
-/gen house -bh <height>
+/gen road -c <count>
 ```
 **Default:** 1
 
-### Window Height [-wdh]
+### Lane Width [-w]
 
-The Window Height Parameter defines the height of the windows of the building.
-To change the window height of the building, add the `-wdh` flag:
+The Lane Width parameter defines the width of each road lane in blocks.
+To change the floor height of the building, add the `-w` flag:
 ```
-/gen house -wdh <height>
+/gen road -w <width>
 ```
-**Default:** 2
+**Default:** 4
 
-### Window Width [-wdw]
+### Lane Gap [-g]
 
-The Window Width Parameter defines the width of the windows of the building.
-To change the window width of the building, add the `-wdw` flag:
+The Lane Gap parameter defines the gap between the two sides of the road. This is useful for building highways or boulevards with a central reserve. Setting this parameter will generate a number of grass blocks in the middle of the road with a stone slab border.
+To change the width of the grass area, add the `-g` flag:
 ```
-/gen house -wdw <width>
+/gen road -g <width>
 ```
-**Default:** 2
+**Default:** 0
 
-### Window Distance [-wdd]
+### Road Marking Length [-ll]
 
-The Window Distance Parameter defines the spacing between the windows of the building.
-To change the window distance of the building, add the `-wdd` flag:
+The Road Marking Length parameter defines the length of each road line.
+**NOTE:** Due to a quirk of WorldEdit, in order for road lines to generate correctly, ensure that your camera points along the direction of the road markings.
+To change the length of the road markings, add the `-ll` flag:
 ```
-/gen house -wdd <distance>
+/gen road -ll <length>
 ```
-**Default:** 2
+**Default:** 3
 
-### Max Roof Height [-mrh]
+### Road Marking Gap [-lg]
 
-The Max Roof Height Parameter defines the maximum height of the roof of the building.
-This can be useful for large buildings with a gable roof that should not extend a certain height.
-To change the maximum roof height of the building, add the `-mrh` flag:
+The Road Marking Gap parameter defines the gap between each road line.
+To change the road marking gap, add the `-lg` flag:
 ```
-/gen house -mrh <distance>
+/gen road -lg <gap>
 ```
-**Default:** 10
+**Default:** 5
+
+### Sidewalk Width [-sw]
+
+The Sidewalk Width parameter defines the width of the sidewalk. This width excludes a line of stone slabs between the road and sidewalk, and the line of stone slabs surrounding the sidewalk.
+To change the sidewalk width, add the `-sw` flag:
+```
+/gen road -sw <width>
+```
+**Default:** 0
+
 ## Block Parameters
 
-### Wall Block [-w]
+![Road Block Parameters]()
 
-The Wall Block defines the main color of the facade of the building.
-To change the building's wall material, add the `-w` flag:
+### Road Material [-m]
+
+The Road Material block defines the block used for the road's surface.
+To change this, add the `-m` flag:
 ```
-/gen house -w <id>
+/gen road -m <id>
 ```
-**Default:** A random wall block <br>
+**Default:** Gray Concrete Powder (252:7)
 To find the correct ID of the block you want to use, click [here](https://www.digminecraft.com/lists/item_id_list_pc_1_12.php)
 
 
-### Roof Block [-r]
+### Road Marking Material [-lm]
 
-The Roof Block of the building. Please note that some roof types will have a limited block selection. <br>
-For the `FLAT` roof type use full blocks.<br>
-For the `SLABS` roof type use slabs.<br>
-For the `STAIRS` roof type use stairs.<br>
-To change the building's roof material, add the `-r` flag:
+The Road Marking material - this is the block used for the road lines.<br>
+To change the road marking material, add the `-lm` flag:
 ```
-/gen house -r <id>
+/gen road -lm <id>
 ```
-**Default:** A random roof block depending on the selected roof type<br>
+**Default:** White Concrete (251)<br>
 To find the correct ID of the block you want to use, click [here](https://www.digminecraft.com/lists/item_id_list_pc_1_12.php)
 
-### Base Block [-b]
+### Sidewalk Material [-sm]
 
-The Base Block defines the base at the bottom of the building.
-To change the base color of the building, add the `-b` flag:
+The block used for the sidewalk.
+To change the sidewalk material, add the `-sm` flag:
 ```
-/gen house -b <id>
+/gen road -sm <id>
 ```
-**Default:** A random base block <br>
+**Default:** Stone Slab (43)<br>
 To find the correct ID of the block you want to use, click [here](https://www.digminecraft.com/lists/item_id_list_pc_1_12.php)
 
-### Window Block [-wd]
-
-The Window Block defines the block that is used for the windows of the building.
-To change the Window color of the building, add the `-wd` flag:
-```
-/gen house -wd <id>
-```
-**Default:** 95:15 (*minecraft:black_stained_glass*) <br>
-To find the correct ID of the block you want to use, click [here](https://www.digminecraft.com/lists/item_id_list_pc_1_12.php)
 <br>
 <br>
-
-
-
-
-
-## Other Parameters
-
-### Roof Type [-rt]
-
-To change the roof type of the building, add the -rt flag:
-```
-/gen house -rt <type>
-```
-**Default:** A random roof type <br>
-
-**Roof Types**:
-- FLAT - A flat roof surrounded with carpet 
-- SLABS - A flat gable roof made out of slabs
-- STAIRS - A gable roof made out of stairs
