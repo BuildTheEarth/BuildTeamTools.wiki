@@ -4,8 +4,8 @@
 * **[Commands & Permissions](https://github.com/BuildTheEarth/BuildTeamPlugin/wiki/Commands-and-Permissions)**
 
 ## Generator Module
-* **[Generator](https://github.com/BuildTheEarth/BuildTeamPlugin/wiki/Generator)**
-* **[House Command](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command)**
-* **[Road Command](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Road-Command)**
-* **[Rail Command (beta)](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)**
-* **[Tree Command](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)**
+* **[Generator Command](https://github.com/BuildTheEarth/BuildTeamPlugin/wiki/Generator)**
+* **[Houses](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command)**
+* **[Roads](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Road-Command)**
+* **[Railways (beta)](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)**
+* **[Trees](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)**
