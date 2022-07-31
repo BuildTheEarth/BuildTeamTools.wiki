@@ -5,10 +5,10 @@ For example the House Generator creates the shell, windows and roof of a given B
 Just by entering a few parameters you can quickly generate a buildings, roads, railways and more.
 
 ### Components
-- [House Generator](houses/README.md)
-- Road Generator (TODO)
-- Railway Generator (TODO)
-- Tree Generator (TODO)
+- [House Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command)
+- [Road Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Road-Command)
+- [Railway Generator (beta)](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)
+- [Tree Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)
 
 ### How to use
 
