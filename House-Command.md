@@ -15,6 +15,7 @@ Before generating the building, please follow these steps to ensure that the hou
 4. Create a selection with WorldEdit that includes the entire outline using a polygon selection (`//sel poly`).
 
 If you did everything correct, your selection should now look similar to this:
+<br>
 <img src="https://user-images.githubusercontent.com/66020920/197909354-b86c5b53-d53e-4c5b-a0bc-5ade25d15ed2.png" width="200">
 <br>
 
