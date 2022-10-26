@@ -14,6 +14,11 @@ Before generating the building, please follow these steps to ensure that the hou
 3. Place a <img src="https://www.digminecraft.com/block_recipes/images/yellow_wool.png" width="16" height="16"> Yellow Wool Block (ID: 35:4) in the center of the outline.
 4. Create a selection with WorldEdit that includes the entire outline using a polygon selection (`//sel poly`).
 
+If you did everything correct, your selection should now look similar to this:
+![2022-10-26_02 52 16](https://user-images.githubusercontent.com/66020920/197909354-b86c5b53-d53e-4c5b-a0bc-5ade25d15ed2.png)
+
+
+
 To enter the generator GUI, enter:
 
 ```
