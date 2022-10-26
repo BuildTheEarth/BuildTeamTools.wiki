@@ -37,6 +37,14 @@ Alternatively, to generate a simple random house, enter:
 /gen house
 ```
 
+If you made a mistake you can undo the generation with:
+
+```
+/gen undo
+```
+
+
+
 # Parameters
 
 To customize building generation, you may add parameters.<br>
