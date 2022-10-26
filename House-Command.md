@@ -16,7 +16,7 @@ Before generating the building, please follow these steps to ensure that the hou
 
 If you did everything correct, your selection should now look similar to this:
 <img src="https://user-images.githubusercontent.com/66020920/197909354-b86c5b53-d53e-4c5b-a0bc-5ade25d15ed2.png" width="200">
-
+<br>
 
 
 To enter the generator GUI, enter:
