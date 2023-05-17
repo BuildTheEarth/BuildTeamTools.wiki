@@ -11,7 +11,7 @@ Before generating the building, please follow these steps to ensure that the hou
 
 1. If the building's outline is not made out of <img src="https://www.digminecraft.com/block_recipes/images/bricks.png" width="16" height="16"> Brick Blocks (ID: 45) make sure to change it to this block.
 2. Place a <img src="https://www.digminecraft.com/block_recipes/images/yellow_wool.png" width="16" height="16"> Yellow Wool Block (ID: 35:4) in the center of the outline.
-3. Create a selection with WorldEdit that includes the entire outline using a polygon (`//sel poly`) or cuboid (`//sel cuboid`) selection.
+3. Create a selection with WorldEdit that includes the entire outline. Cuboid and Polygon selections are possible.
 
 If you did everything correct, your selection should now look similar to this:
 <br>
