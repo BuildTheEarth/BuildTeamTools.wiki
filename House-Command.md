@@ -10,9 +10,8 @@ The house generator works by using a brick outline of the building on the ground
 Before generating the building, please follow these steps to ensure that the house generates without any issues:
 
 1. If the building's outline is not made out of <img src="https://www.digminecraft.com/block_recipes/images/bricks.png" width="16" height="16"> Brick Blocks (ID: 45) make sure to change it to this block.
-2. Make sure that the entire outline is at the same height/level.
-3. Place a <img src="https://www.digminecraft.com/block_recipes/images/yellow_wool.png" width="16" height="16"> Yellow Wool Block (ID: 35:4) in the center of the outline.
-4. Create a selection with WorldEdit that includes the entire outline using a polygon selection (`//sel poly`).
+2. Place a <img src="https://www.digminecraft.com/block_recipes/images/yellow_wool.png" width="16" height="16"> Yellow Wool Block (ID: 35:4) in the center of the outline.
+3. Create a selection with WorldEdit that includes the entire outline using a polygon (`//sel poly`) or cuboid (`//sel cuboid`) selection.
 
 If you did everything correct, your selection should now look similar to this:
 <br>
