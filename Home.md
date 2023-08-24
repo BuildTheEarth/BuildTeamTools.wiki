@@ -18,5 +18,7 @@ All used Libraries and API's are listed below.
 - Build Team Security (PLANNED)
 - [Sledgehammer](https://github.com/noahhusby/Sledgehammer) (PLANNED)
 
+
 ## Epics and Visions
-[BTE Network Centralisation](https://github.com/BuildTheEarth/BuildTeamTools/wiki/BTE Network Centralisation Feel)
+
+[BTE Network Centralisation](https://github.com/BuildTheEarth/BuildTeamTools/wiki/BTE-Network-Centralisation-Feel)
