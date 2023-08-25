@@ -33,7 +33,7 @@ This page has an overview of all the crop types currently available along with t
 
 <img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/8631c0ec-7749-403c-a2cb-de11aaa09107" width="500px">
 
-## Harvested
+## Harvested (Requires lines!)
 
 ### Dry
 
@@ -43,7 +43,7 @@ This page has an overview of all the crop types currently available along with t
 
 <img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/95d78040-3b50-41a5-a24f-c81304b38458" width="500px">
 
-## Other
+## Other (Requires lines!)
 
 ### Dry
 
@@ -53,11 +53,11 @@ This page has an overview of all the crop types currently available along with t
 
 <img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/4deb015c-31cf-4604-8ff9-2a14480302f6" width="500px">
 
-## Vineyard
+## Vineyard (Requires lines!)
 
 <img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/84ffb55d-1e5e-4f48-a567-82447814ddd2" width="500px">
 
-## Pear
+## Pear (Requires lines!)
 
 <img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/84ffb55d-1e5e-4f48-a567-82447814ddd2" width="500px">
 
