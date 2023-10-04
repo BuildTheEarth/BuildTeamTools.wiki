@@ -3,68 +3,138 @@ This page has an overview of all the crop types currently available along with t
 
 # List of Field Types
 
-## Potato (Requires lines!)
+## Potato Field
 
 ### Low
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/00bd4ff1-6030-421f-9a52-a35ea28bc27e" width="500px">
+A potato field in the early stages. <br>
+
+Command:<br>
+`/gen field -c POTATO -t LOW`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/72c943c6-7541-4c95-8a79-a5493147afff" width="500px">
 
 ### Tall
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/641d94c9-d34c-4515-a115-00b845b632ca" width="500px">
+A fully grown potato field. <br>
 
-## Wheat
+Command:<br>
+`/gen field -c POTATO -t TALL`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/0c32283e-b820-41ae-a0b8-101ad622ee2c" width="500px">
+
+## Wheat Field
 
 ### Light
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/490eff31-6569-4345-a920-b5a25f50456a" width="500px">
+A wheat field in the early stages. <br>
+
+Command:<br>
+`/gen field -c WHEAT -t LIGHT`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/e7e8847a-aa36-4272-8b66-5a98cd8a1fe2" width="500px">
 
 ### Dark
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/16dc99c5-dc0c-4cc2-8265-c394bf3f26f5" width="500px">
+A fully grown wheat field. <br>
 
-## Corn
+Command:<br>
+`/gen field -c WHEAT -t DARK`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/fc2dae5e-2cc6-4fc7-b38f-e6a4af2bcad9" width="500px">
+
+## Corn Field
 
 ### Harvested
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/efb9cac0-bbfc-4232-9a1f-62b3c3387726" width="500px">
+A harvested corn field. <br>
+
+Command:<br>
+`/gen field -c CORN -t HARVESTED`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/7f7c4274-f692-483d-bebd-fd3b3b5f3111" width="500px">
 
 ### Tall
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/8631c0ec-7749-403c-a2cb-de11aaa09107" width="500px">
+A fully grown corn field. <br>
 
-## Harvested (Requires lines!)
+Command:<br>
+`/gen field -c CORN -t TALL`
 
-### Dry
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/8955171d-462a-430c-9284-7a6c57e6d21b" width="500px">
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/4b343a99-8e28-479d-ba63-1670eb38a771" width="500px">
-
-### Wet
-
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/95d78040-3b50-41a5-a24f-c81304b38458" width="500px">
-
-## Other (Requires lines!)
+## Harvested Field
 
 ### Dry
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/d6f50c1c-f7f9-41ad-8ea2-1a7b6f14e68c" width="500px">
+A harvested dried out field. <br>
+
+Command:<br>
+`/gen field -c HARVESTED -t DRY`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/70fa37b8-6049-45d0-889f-075d9ab09268" width="500px">
 
 ### Wet
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/4deb015c-31cf-4604-8ff9-2a14480302f6" width="500px">
+A harvested wet field. <br>
 
-## Vineyard (Requires lines!)
+Command:<br>
+`/gen field -c HARVESTED -t WET`
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/84ffb55d-1e5e-4f48-a567-82447814ddd2" width="500px">
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/f79b1b77-3cd0-4f52-bf58-a95c0ac04e6c" width="500px">
 
-## Pear (Requires lines!)
+## Other
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/84ffb55d-1e5e-4f48-a567-82447814ddd2" width="500px">
+### Dry
+
+A dry field. <br>
+
+Command:<br>
+`/gen field -c OTHER -t DRY`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/9ac78691-2686-4f92-9f21-b1d28564b72c" width="500px">
+
+### Wet
+
+A wet field. <br>
+
+Command:<br>
+`/gen field -c OTHER -t WET`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/f2741f60-33cf-495e-bae9-3f48014347ce" width="500px">
+
+## Vineyard Field
+
+A vineyard field. <br>
+
+Command:<br>
+`/gen field -c VINEYARD`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/deccf48a-c956-49ce-9860-6a1752b50630" width="500px">
+
+## Pear Field
+
+A pear field. <br>
+
+Command:<br>
+`/gen field -c PEAR`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/6a1e7adc-49d9-4214-b729-3f6e88c00147" width="500px">
 
 ## Cattle
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/7908e9ba-33fd-4f73-a67f-ff80a8baa808" width="500px">
+A cattle field. <br>
+
+Command:<br>
+`/gen field -c CATTLE`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/0f75ed05-87f0-4da8-a812-a36dad0fb101" width="500px">
 
 ## Meadow
 
-<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66461508/61c4363a-4112-4ac1-a7f3-21b272e5fe4d" width="500px">
+A meadow field. <br>
+
+Command:<br>
+`/gen field -c MEADOW`
+
+<img src="https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/9c4065e2-1c5a-4fd3-aff7-d9e7b40e89b3" width="500px">
