@@ -7,7 +7,7 @@ For any questions regarding setup or contributing feel free to contact us.
 
 ## Modules
 
-- [Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Generator)
+- [Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Generators)
   - [Houses](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command)
   - [Roads](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Road-Command)
   - [Railways](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)
