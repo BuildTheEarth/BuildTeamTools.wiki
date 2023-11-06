@@ -52,11 +52,11 @@ If you made a mistake you can undo the generation with:
 To customize field generation, you may add parameters.<br>
 All parameters are **optional** and if not set they will either use a random or fixed value.
 
-### Crop Type [-c]
+### Crop Type [-t]
 
 The Crop Type changes the main look of the field. To view a list of all availabe Crop Types, click [here](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Crop-Types)
 
-### Crop Stage [-t]
+### Crop Stage [-s]
 
 Some Crop Types have additional customisations options. These usually entail different growth stages. To view a list of crops and their stages, click [here](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Crop-Types)
 
