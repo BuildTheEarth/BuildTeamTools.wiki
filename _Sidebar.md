@@ -9,6 +9,7 @@
   - [Custom Windows](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command/_edit#custom-windows)
   - [Gable Roofs](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command/_edit#gable-roofs)
   - [Balconies](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command/_edit#balconies)
+  - [Parameters](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command/_edit#parameters)
 * **[Road Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Road-Command)**
 * **[Railway Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)**
 * **[Tree Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)**
