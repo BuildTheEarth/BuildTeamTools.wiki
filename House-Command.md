@@ -119,8 +119,6 @@ To customize building generation, you may add parameters.<br>
 All parameters are **optional** and if not set they will either use a random or fixed value.
 
 
-## Special Parameters
-
 ### Roof Type [-rt]
 
 To change the roof type of the building, add the -rt flag:
