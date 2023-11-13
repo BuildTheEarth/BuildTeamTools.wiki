@@ -6,10 +6,10 @@
 ## Generator Module
 **[Generators](https://github.com/BuildTheEarth/BuildTeamPlugin/wiki/Generators)**
 * **[House Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command)**
-  - [Custom Windows](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command/_edit#custom-windows)
-  - [Gable Roofs](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command/_edit#gable-roofs)
-  - [Balconies](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command/_edit#balconies)
-  - [Parameters](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command/_edit#parameters)
+  - [Custom Windows](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command#custom-windows)
+  - [Gable Roofs](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command#gable-roofs)
+  - [Balconies](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command#balconies)
+  - [Parameters](https://github.com/BuildTheEarth/BuildTeamTools/wiki/House-Command#parameters)
 * **[Road Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Road-Command)**
 * **[Railway Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Rail-Command)**
 * **[Tree Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)**
