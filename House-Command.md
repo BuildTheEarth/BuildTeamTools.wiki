@@ -65,6 +65,9 @@ Gable roofs are a popular roof style for houses, characterized by two sloping si
 
 ![Pointed Roofs](https://github.com/BuildTheEarth/BuildTeamTools/assets/66020920/98084a81-bea7-42e7-a132-6765427a826b)
 
+<details>
+<summary>More Info</summary>
+
 Before generating a gable roof, you need to figure out which roof type you want to use.
 
 We currently support those roof types:
@@ -102,6 +105,7 @@ You can open up the roof to any side you want. Just make sure that there are two
 If the lime wools are two far away its better to place multiple blue wools to make them spread effectively:
 
 NO IMAGE AVAILABLE YET
+</details>
 
 ## Balconies
 
