@@ -18,6 +18,9 @@
 ## Sledgehammer Module
 *TODO*
 
+## KML Module
+**[KML pasting](https://github.com/BuildTheEarth/BuildTeamTools/wiki/KML-pasting)**
+
 ## Statistics Module
 *TODO*
 
