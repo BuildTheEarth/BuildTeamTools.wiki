@@ -14,6 +14,7 @@ For any questions regarding setup or contributing feel free to contact us.
   - [Trees](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)
   - [Fields](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Field-Command)
 - [Sledgehammer](https://github.com/noahhusby/Sledgehammer) (PLANNED)
+- [KML pasting](https://github.com/BuildTheEarth/BuildTeamTools/wiki/KML-pasting)
 - Statistics (PLANNED)
 - Plot System (PLANNED)
 - Tutorials (PLANNED)
