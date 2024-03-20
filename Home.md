@@ -14,7 +14,7 @@ For any questions regarding setup or contributing feel free to contact us.
   - [Trees](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Tree-Command)
   - [Fields](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Field-Command)
   - [Geo Import](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Geo-Import)
-- [Sledgehammer](https://github.com/noahhusby/Sledgehammer) (PLANNED)
+- [Sledgehammer](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Sledgehammer)
 - Statistics (PLANNED)
 - Plot System (PLANNED)
 - Tutorials (PLANNED)
