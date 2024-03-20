@@ -16,7 +16,7 @@
 * **[Field Generator](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Field-Command)**
 
 ## Sledgehammer Module
-*TODO*
+[Sledgehammer](https://github.com/BuildTheEarth/BuildTeamTools/wiki/Sledgehammer)
 
 ## KML Module
 **[KML pasting](https://github.com/BuildTheEarth/BuildTeamTools/wiki/KML-pasting)**
