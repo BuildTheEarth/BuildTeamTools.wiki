@@ -1,3 +1,13 @@
+# THIS DOCUMENTATION HAS MOVED TO HTTPS://RESOURCES.BUILDTHEEARTH.NET/ !!!
+# THIS DOCUMENTATION HAS MOVED TO HTTPS://RESOURCES.BUILDTHEEARTH.NET/ !!!
+
+
+
+
+
+
+
+
 **Welcome to the BuildTeamTools Plugin Documentation! - An easy to use toolset for BuildTeams of BuildTheEarth.**
 
 The BuildTeamTools Plugin is an essential part of any BuildTheEarth BuildTeam server, meant to provide a large set of tools for their builders. The system is designed to make it easier for unexperienced people, casual players and applicants to start building in BTE. The Generator module for example can massively shorten the building process by eliminating any repetitive and boring tasks that come up while creating any structure in BuildTheEarth.
